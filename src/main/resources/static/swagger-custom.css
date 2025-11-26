@@ -1,0 +1,61 @@
+
+.swagger-ui .topbar {
+    background-color: #0d47a1 !important;
+    border-bottom: 4px solid #00bcd4;
+}
+
+/* ====== Logo ====== */
+.swagger-ui .topbar-wrapper img {
+    content: url("/logo.png");
+    width: 45px;
+    margin-right: 10px;
+}
+
+.swagger-ui .topbar-wrapper .link span {
+    color: #ffffff !important;
+    font-weight: bold;
+    font-size: 20px;
+    letter-spacing: 1px;
+}
+
+.swagger-ui .opblock-tag {
+    color: #0d47a1 !important;
+    font-weight: 600;
+}
+
+.swagger-ui .btn.authorize {
+    background-color: #00acc1 !important;
+    color: white !important;
+    border-radius: 8px;
+    border: none;
+}
+
+.swagger-ui .btn.execute {
+    background-color: #00897b !important; /* Vert émeraude */
+    color: white !important;
+    border-radius: 8px;
+    border: none;
+}
+
+.swagger-ui {
+    background-color: #f7f9fb; /* Gris très clair */
+}
+
+/* ====== Encadrés des requêtes ====== */
+.swagger-ui .opblock {
+    border: 1px solid #b3e5fc;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    border-radius: 10px;
+}
+
+/* ====== Liens ====== */
+.swagger-ui a {
+    color: #0288d1;
+}
+
+/* ====== Table des paramètres ====== */
+.swagger-ui table.parameters td,
+.swagger-ui table.parameters th {
+    border-color: #b3e5fc;
+}
+
