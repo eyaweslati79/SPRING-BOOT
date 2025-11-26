@@ -11,7 +11,6 @@ import java.util.List;
 
 public interface CommandeRepository extends JpaRepository<Commande, Long> {
 
-    // NOTE: adapter les noms de colonnes/table si votre schéma est différent (`commande`, `statut`, `date_commande`, `total`)
 
     // 1. Trouver les commandes par statut
     @Query(value = "SELECT * FROM commande WHERE statut = :statut", nativeQuery = true)
