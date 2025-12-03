@@ -53,14 +53,14 @@ public interface ArticleRepository extends JpaRepository<Article, Long> {
     @Query("SELECT a FROM Article a WHERE a.prixArticle IS NOT NULL")
     List<Article> findWithPrixNotNull();
 
-    @Query("SELECT DISTINCT a FROM Article a JOIN a.promotions p WHERE p.dateDebut <= :date AND (p.dateFin IS NULL OR p.dateFin >= :date)")
-    List<Article> findWithActivePromotions(@Param("date") LocalDate date);
+//    @Query("SELECT DISTINCT a FROM Article a JOIN a.promotions p WHERE p.dateDebut <= :date AND (p.dateFin IS NULL OR p.dateFin >= :date)")
+//    List<Article> findWithActivePromotions(@Param("date") LocalDate date);
 
     @Query("SELECT a FROM Article a WHERE LOWER(a.nomArticle) LIKE CONCAT('%', LOWER(:text), '%') AND a.prixArticle BETWEEN :min AND :max")
     List<Article> findByNomContainingAndPrixBetween(@Param("text") String text, @Param("min") float min, @Param("max") float max);
 }
 
-}
+
 
 
 

@@ -1,18 +1,19 @@
 package tn.esprit.spring.tpcafeeyaweslati.services;
 
 import lombok.AllArgsConstructor;
+import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 import tn.esprit.spring.tpcafeeyaweslati.Entities.CarteFidelite;
-import tn.esprit.spring.tpcafeeyaweslati.repositories.CarteFidelitéRepository;
+import tn.esprit.spring.tpcafeeyaweslati.repositories.CarteFideliteRepository;
 
 import java.time.LocalDate;
 import java.util.List;
 
 @Service
-@AllArgsConstructor
+@RequiredArgsConstructor
 public class CarteFideliteService implements ICarteFideliteService {
 
-    private final CarteFidelitéRepository carteFideliteRepository;
+    private final CarteFideliteRepository carteFideliteRepository;
 
     @Override
     public CarteFidelite addCarteFidelite(CarteFidelite carteFidelite) {

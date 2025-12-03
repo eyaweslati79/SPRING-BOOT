@@ -69,5 +69,10 @@ public class ArticleService implements IArticleService {
     public boolean verifArticleById(Long id) {
         return articleRepository.existsById(id);
     }
+
+    @Override
+    public Article ajouterArticleEtPromotions(Article article) {
+        return null;
+    }
 }
 

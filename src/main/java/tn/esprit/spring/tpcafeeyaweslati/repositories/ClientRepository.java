@@ -1,20 +1,20 @@
 
 package tn.esprit.spring.tpcafeeyaweslati.repositories;
 import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
 import tn.esprit.spring.tpcafeeyaweslati.Entities.Client;
-import tn.esprit.spring.tpcafeeyaweslati.Entities.StatusCommande;
 
 import java.time.LocalDate;
 import java.util.List;
-import java.util.Optional;
 
+@Repository
 public interface ClientRepository extends JpaRepository<Client, Long> {
 
     List<Client> findByNom(String nom);
 
     List<Client> findByPrenom(String prenom);
 
-    Optional<Client> findByNomAndPrenom(String nom, String prenom);
+    Client findByNomAndPrenom(String nom, String prenom);
 
     boolean existsByNom(String nom);
 
@@ -44,15 +44,15 @@ public interface ClientRepository extends JpaRepository<Client, Long> {
 
     List<Client> findByAdresseVilleIn(List<String> villes);
 
-    List<Client> findByPtsAccumulesGreaterThan(Integer value);
+    //List<Client> findByPtsAccumulesGreaterThan(Integer value);
 
-    List<Client> findByPtsAccumulesGreaterThanEqual(Integer value);
+    //List<Client> findByPtsAccumulesGreaterThanEqual(Integer value);
 
-    List<Client> findByPtsAccumulesBetween(Integer start, Integer end);
+   // List<Client> findByPtsAccumulesBetween(Integer start, Integer end);
 
-    List<Client> findByCommandesArticlesNom(String articleName);
+    //List<Client> findByCommandesArticlesNom(String articleName);
 
-    List<Client> findByNomContainingAndCommandesArticlesType(String namePart, String articleType);
+   // List<Client> findByNomContainingAndCommandesArticlesType(String namePart, String articleType);
 
 
 }

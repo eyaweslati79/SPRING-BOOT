@@ -21,6 +21,6 @@ public class CarteFidelite {
     private int pointsAccumules;
     @Column(name = "date_creation")
     private LocalDate dateCreation;
-    @OneToOne(mappedBy = "carteFid")
+    @OneToOne(mappedBy = "carteFidelite")
     Client client;
 }

@@ -1,18 +1,18 @@
 package tn.esprit.spring.tpcafeeyaweslati.RestController;
 
-import lombok.AllArgsConstructor;
+import lombok.RequiredArgsConstructor;
 import org.springframework.web.bind.annotation.*;
 import tn.esprit.spring.tpcafeeyaweslati.Entities.CarteFidelite;
 import tn.esprit.spring.tpcafeeyaweslati.services.ICarteFideliteService;
 
 import java.util.List;
 
-@AllArgsConstructor
+@RequiredArgsConstructor
 @RestController
 @RequestMapping("cartesFidelite")
 public class CarteFideliteRestcontrollers {
 
-    private ICarteFideliteService carteFideliteService;
+    private final ICarteFideliteService carteFideliteService;
 
     @PostMapping
     public CarteFidelite addCarte(@RequestBody CarteFidelite c) {

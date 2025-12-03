@@ -3,14 +3,15 @@ import org.springframework.data.domain.Pageable;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.jpa.repository.Modifying;
 import org.springframework.data.jpa.repository.Query;
+import org.springframework.stereotype.Repository;
 import org.springframework.transaction.annotation.Transactional;
 import org.springframework.data.repository.query.Param;
 import tn.esprit.spring.tpcafeeyaweslati.Entities.CarteFidelite;
 
 import java.time.LocalDate;
 import java.util.List;
-
-interface CarteFideliteRepository extends JpaRepository<CarteFidelite, Long> {
+@Repository
+public interface CarteFideliteRepository extends JpaRepository<CarteFidelite, Long> {
 
     @Query("SELECT c FROM CarteFidelite c WHERE c.pointsAccumules = :points")
     List<CarteFidelite> findByelpoinnet(@Param("points") int points);

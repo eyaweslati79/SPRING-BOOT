@@ -30,7 +30,7 @@ public class Client {
     @OneToOne
     Adresse adresse;
     @OneToOne
-    CarteFidelite carteFid;
+    private CarteFidelite carteFidelite;
     @OneToMany (mappedBy ="client")
     List<Commande> commandes;
 

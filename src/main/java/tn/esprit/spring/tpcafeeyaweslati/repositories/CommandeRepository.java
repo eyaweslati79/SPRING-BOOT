@@ -65,4 +65,7 @@ public interface CommandeRepository extends JpaRepository<Commande, Long> {
     // 13. Trouver le top 3 des commandes les plus récentes
     @Query(value = "SELECT * FROM commande ORDER BY date_commande DESC LIMIT 3", nativeQuery = true)
     List<Commande> findTop3MostRecentNative();
+
+
+    Commande findByDateCommande(LocalDate dateCommande);
 }

@@ -14,6 +14,6 @@ public interface IArticleService {
     void deleteArticleById(Long id);
     long countingArticles();
     boolean verifArticleById(Long id);
-
+    Article ajouterArticleEtPromotions(Article article);
 
 }
